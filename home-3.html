@@ -23,6 +23,7 @@
 	============================== -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="image" href="assets/img/hero/hero_3_1.webp" imagesrcset="assets/img/hero/hero_3_1-800.webp 800w, assets/img/hero/hero_3_1.webp 1200w" imagesizes="(max-width: 575px) calc(100vw - 24px), 1116px" fetchpriority="high">
     <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
 
 
@@ -60,7 +61,7 @@
     ==============================-->
     <div class="preloader ">
         <div class="preloader-inner">
-            <img src="assets/img/logo-white.svg" alt="Artvista">
+            <img src="assets/img/logo-white.svg" alt="Artvista" width="180" height="60">
             <span class="loader"></span>
         </div>
     </div>
@@ -71,7 +72,7 @@
             <div class="widget footer-widget">
                 <div class="widget widget-about footer-widget">
                     <div class="footer-logo">
-                        <a href="index.html"><img src="assets/img/logo-white.svg" alt="logo"></a>
+                        <a href="index.html"><img src="assets/img/logo-white.svg" alt="logo" width="180" height="60"></a>
                     </div>
                     <p class="about-text mb-4 text-white">A small business can be better than a big business because of agility and adaptability due to their size and scale.</p>
                     
@@ -89,7 +90,7 @@
                     <div class="recent-post-wrap mt-40">
                         <div class="recent-post">
                             <div class="media-img">
-                                <a href="blog-details.html"><img src="assets/img/widget/widget1-1.png" alt="Blog Image"></a>
+                                <a href="blog-details.html"><img src="assets/img/widget/widget1-1.webp" alt="Blog Image" width="85" height="85" loading="lazy" decoding="async"></a>
                             </div>
                             <div class="media-body">
                                 <div class="recent-post-meta">
@@ -100,7 +101,7 @@
                         </div>
                         <div class="recent-post">
                             <div class="media-img">
-                                <a href="blog-details.html"><img src="assets/img/widget/widget1-2.png" alt="Blog Image"></a>
+                                <a href="blog-details.html"><img src="assets/img/widget/widget1-2.webp" alt="Blog Image" width="85" height="85" loading="lazy" decoding="async"></a>
                             </div>
                             <div class="media-body">
                                 <div class="recent-post-meta">
@@ -111,7 +112,7 @@
                         </div>
                         <div class="recent-post">
                             <div class="media-img">
-                                <a href="blog-details.html"><img src="assets/img/widget/widget1-3.png" alt="Blog Image"></a>
+                                <a href="blog-details.html"><img src="assets/img/widget/widget1-3.webp" alt="Blog Image" width="85" height="85" loading="lazy" decoding="async"></a>
                             </div>
                             <div class="media-body">
                                 <div class="recent-post-meta">
@@ -148,7 +149,7 @@
         <div class="mobile-menu-area text-center">
             <button class="menu-toggle"><i class="fas fa-times"></i></button>
             <div class="mobile-logo">
-                <a href="index.html"><img src="assets/img/logo-white.svg" alt="Artvista"></a>
+                <a href="index.html"><img src="assets/img/logo-white.svg" alt="Artvista" width="180" height="60"></a>
             </div>
             <div class="mobile-menu">
                 <ul>
@@ -278,7 +279,7 @@
                     <div class="row align-items-center justify-content-between">
                         <div class="col-auto">
                             <div class="header-logo">
-                                <a href="index.html"><img src="assets/img/logo.svg" alt="logo"></a>
+                                <a href="index.html"><img src="assets/img/logo.svg" alt="logo" width="180" height="60"></a>
                             </div>
                         </div>
                         <div class="col-auto">
@@ -374,6 +375,8 @@
     </header>
 
     <div id="smooth-wrapper">
+        <!-- reserve the header height before first paint (main.js sets the same value on ready) -->
+        <script>(function(){var h=document.querySelector(".nav-header"),w=document.getElementById("smooth-wrapper"),s=document.querySelector(".sticky-wrapper");if(h&&w){w.style.paddingTop=(s&&s.classList.contains("sticky")?0:h.offsetHeight)+"px"}})();</script>
         <div id="smooth-content">
         <!--==============================
         Hero Area
@@ -387,7 +390,7 @@
                             <h1 class="hero-title" data-ani="slider-custom-anim-left" data-ani-delay="0.15s">Event Hosting</h1>
                             <h1 class="hero-title style2" data-ani="slider-custom-anim-left" data-ani-delay="0.2s">And Venue</h1>   
                             <div class="hero-thumb3-1">
-                                <img src="assets/img/hero/hero_3_1.png" alt="img">
+                                <img src="assets/img/hero/hero_3_1.webp" alt="img" srcset="assets/img/hero/hero_3_1-800.webp 800w, assets/img/hero/hero_3_1.webp 1200w" sizes="(max-width: 575px) calc(100vw - 24px), 1116px" width="1200" height="1200" fetchpriority="high">
                                 <a class="btn gsap-magnetic" href="about.html">Ticket</a>
                                 <div class="event-vanue-details">
                                     <span>10 June.2024. kapan</span>
@@ -405,7 +408,7 @@
                             <h1 class="hero-title" data-ani="slider-custom-anim-left" data-ani-delay="0.15s">Event Hosting</h1>
                             <h1 class="hero-title style2" data-ani="slider-custom-anim-left" data-ani-delay="0.2s">And Venue</h1>   
                             <div class="hero-thumb3-1">
-                                <img src="assets/img/hero/hero_3_2.png" alt="img">
+                                <img src="assets/img/hero/hero_3_2.webp" alt="img" srcset="assets/img/hero/hero_3_2-800.webp 800w, assets/img/hero/hero_3_2.webp 1200w" sizes="(max-width: 575px) calc(100vw - 24px), 1116px" width="1200" height="800" fetchpriority="low" decoding="async">
                                 <a class="btn gsap-magnetic" href="about.html">Ticket</a>
                                 <div class="event-vanue-details">
                                     <span>10 June.2024. kapan</span>
@@ -423,7 +426,7 @@
                             <h1 class="hero-title" data-ani="slider-custom-anim-left" data-ani-delay="0.15s">Event Hosting</h1>
                             <h1 class="hero-title style2" data-ani="slider-custom-anim-left" data-ani-delay="0.2s">And Venue</h1>   
                             <div class="hero-thumb3-1">
-                                <img src="assets/img/hero/hero_3_1.png" alt="img">
+                                <img src="assets/img/hero/hero_3_1.webp" alt="img" srcset="assets/img/hero/hero_3_1-800.webp 800w, assets/img/hero/hero_3_1.webp 1200w" sizes="(max-width: 575px) calc(100vw - 24px), 1116px" width="1200" height="1200" fetchpriority="low" decoding="async">
                                 <a class="btn gsap-magnetic" href="about.html">Ticket</a>
                                 <div class="event-vanue-details">
                                     <span>10 June.2024. kapan</span>
@@ -441,7 +444,7 @@
                             <h1 class="hero-title" data-ani="slider-custom-anim-left" data-ani-delay="0.15s">Event Hosting</h1>
                             <h1 class="hero-title style2" data-ani="slider-custom-anim-left" data-ani-delay="0.2s">And Venue</h1>   
                             <div class="hero-thumb3-1">
-                                <img src="assets/img/hero/hero_3_2.png" alt="img">
+                                <img src="assets/img/hero/hero_3_2.webp" alt="img" srcset="assets/img/hero/hero_3_2-800.webp 800w, assets/img/hero/hero_3_2.webp 1200w" sizes="(max-width: 575px) calc(100vw - 24px), 1116px" width="1200" height="800" fetchpriority="low" decoding="async">
                                 <a class="btn gsap-magnetic" href="about.html">Ticket</a>
                                 <div class="event-vanue-details">
                                     <span>10 June.2024. kapan</span>
@@ -481,9 +484,9 @@
         <div class="about-area-2 overflow-hidden bg-title position-relative">
             <div class="img-box2 wow custom-anim-left" data-wow-duration="1.5s" data-wow-delay="0.1s">
                 <div class="video-wrap">
-                    <img src="assets/img/normal/about_2-1.png" alt="img">
+                    <img src="assets/img/normal/about_2-1.webp" alt="img" width="1001" height="709" loading="lazy" decoding="async">
                     <a href="https://www.youtube.com/watch?v=PwYewBMlkJw" class="play-btn popup-video">
-                        <img src="assets/img/icon/play-btn.svg" alt="img">
+                        <img src="assets/img/icon/play-btn.svg" alt="img" width="95" height="120">
                     </a>
                 </div>
             </div>
@@ -517,8 +520,8 @@
                         <div class="item m-item">
                             <div class="portfolio-card-3">
                                 <div class="portfolio-thumb">
-                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_1.png">
-                                        <img src="assets/img/portfolio/portfolio3_1.png" alt="portfolio">
+                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_1.webp">
+                                        <img src="assets/img/portfolio/portfolio3_1.webp" alt="portfolio" width="393" height="196" loading="lazy" decoding="async">
                                     </a>
                                 </div>
                                 <div class="portfolio-details">
@@ -532,8 +535,8 @@
                         <div class="item m-item">
                             <div class="portfolio-card-3">
                                 <div class="portfolio-thumb">
-                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_2.png">
-                                        <img src="assets/img/portfolio/portfolio3_2.png" alt="portfolio">
+                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_2.webp">
+                                        <img src="assets/img/portfolio/portfolio3_2.webp" alt="portfolio" width="393" height="196" loading="lazy" decoding="async">
                                     </a>
                                 </div>
                                 <div class="portfolio-details">
@@ -547,8 +550,8 @@
                         <div class="item m-item">
                             <div class="portfolio-card-3">
                                 <div class="portfolio-thumb">
-                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_1.png">
-                                        <img src="assets/img/portfolio/portfolio3_1.png" alt="portfolio">
+                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_1.webp">
+                                        <img src="assets/img/portfolio/portfolio3_1.webp" alt="portfolio" width="393" height="196" loading="lazy" decoding="async">
                                     </a>
                                 </div>
                                 <div class="portfolio-details">
@@ -562,8 +565,8 @@
                         <div class="item m-item">
                             <div class="portfolio-card-3">
                                 <div class="portfolio-thumb">
-                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_2.png">
-                                        <img src="assets/img/portfolio/portfolio3_2.png" alt="portfolio">
+                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_2.webp">
+                                        <img src="assets/img/portfolio/portfolio3_2.webp" alt="portfolio" width="393" height="196" loading="lazy" decoding="async">
                                     </a>
                                 </div>
                                 <div class="portfolio-details">
@@ -581,8 +584,8 @@
                         <div class="item m-item">
                             <div class="portfolio-card-3">
                                 <div class="portfolio-thumb">
-                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_3.png">
-                                        <img src="assets/img/portfolio/portfolio3_3.png" alt="portfolio">
+                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_3.webp">
+                                        <img src="assets/img/portfolio/portfolio3_3.webp" alt="portfolio" width="393" height="196" loading="lazy" decoding="async">
                                     </a>
                                 </div>
                                 <div class="portfolio-details">
@@ -596,8 +599,8 @@
                         <div class="item m-item">
                             <div class="portfolio-card-3">
                                 <div class="portfolio-thumb">
-                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_4.png">
-                                        <img src="assets/img/portfolio/portfolio3_4.png" alt="portfolio">
+                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_4.webp">
+                                        <img src="assets/img/portfolio/portfolio3_4.webp" alt="portfolio" width="393" height="196" loading="lazy" decoding="async">
                                     </a>
                                 </div>
                                 <div class="portfolio-details">
@@ -611,8 +614,8 @@
                         <div class="item m-item">
                             <div class="portfolio-card-3">
                                 <div class="portfolio-thumb">
-                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_5.png">
-                                        <img src="assets/img/portfolio/portfolio3_5.png" alt="portfolio">
+                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_5.webp">
+                                        <img src="assets/img/portfolio/portfolio3_5.webp" alt="portfolio" width="393" height="196" loading="lazy" decoding="async">
                                     </a>
                                 </div>
                                 <div class="portfolio-details">
@@ -630,8 +633,8 @@
                         <div class="item m-item">
                             <div class="portfolio-card-3">
                                 <div class="portfolio-thumb">
-                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_6.png">
-                                        <img src="assets/img/portfolio/portfolio3_6.png" alt="portfolio">
+                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_6.webp">
+                                        <img src="assets/img/portfolio/portfolio3_6.webp" alt="portfolio" width="355" height="196" loading="lazy" decoding="async">
                                     </a>
                                 </div>
                                 <div class="portfolio-details">
@@ -645,8 +648,8 @@
                         <div class="item m-item">
                             <div class="portfolio-card-3">
                                 <div class="portfolio-thumb">
-                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_7.png">
-                                        <img src="assets/img/portfolio/portfolio3_7.png" alt="portfolio">
+                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_7.webp">
+                                        <img src="assets/img/portfolio/portfolio3_7.webp" alt="portfolio" width="338" height="196" loading="lazy" decoding="async">
                                     </a>
                                 </div>
                                 <div class="portfolio-details">
@@ -660,8 +663,8 @@
                         <div class="item m-item">
                             <div class="portfolio-card-3">
                                 <div class="portfolio-thumb">
-                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_8.png">
-                                        <img src="assets/img/portfolio/portfolio3_8.png" alt="portfolio">
+                                    <a class="popup-image" href="assets/img/portfolio/portfolio3_8.webp">
+                                        <img src="assets/img/portfolio/portfolio3_8.webp" alt="portfolio" width="393" height="196" loading="lazy" decoding="async">
                                     </a>
                                 </div>
                                 <div class="portfolio-details">
@@ -692,7 +695,7 @@
                         <div class="item m-item">
                             <div class="instagram-card">
                                 <div class="instagram-card-img">
-                                    <img src="assets/img/instagram/insta_feed1.png" alt="portfolio">
+                                    <img src="assets/img/instagram/insta_feed1.webp" alt="portfolio" width="320" height="369" loading="lazy" decoding="async">
                                     <a class="icon-btn" href="https://www.instagram.com/">
                                         <i class="fab fa-instagram"></i>
                                     </a>
@@ -702,7 +705,7 @@
                         <div class="item m-item">
                             <div class="instagram-card">
                                 <div class="instagram-card-img">
-                                    <img src="assets/img/instagram/insta_feed2.png" alt="portfolio">
+                                    <img src="assets/img/instagram/insta_feed2.webp" alt="portfolio" width="320" height="369" loading="lazy" decoding="async">
                                     <a class="icon-btn" href="https://www.instagram.com/">
                                         <i class="fab fa-instagram"></i>
                                     </a>
@@ -712,7 +715,7 @@
                         <div class="item m-item">
                             <div class="instagram-card">
                                 <div class="instagram-card-img">
-                                    <img src="assets/img/instagram/insta_feed3.png" alt="portfolio">
+                                    <img src="assets/img/instagram/insta_feed3.webp" alt="portfolio" width="320" height="369" loading="lazy" decoding="async">
                                     <a class="icon-btn" href="https://www.instagram.com/">
                                         <i class="fab fa-instagram"></i>
                                     </a>
@@ -722,7 +725,7 @@
                         <div class="item m-item">
                             <div class="instagram-card">
                                 <div class="instagram-card-img">
-                                    <img src="assets/img/instagram/insta_feed4.png" alt="portfolio">
+                                    <img src="assets/img/instagram/insta_feed4.webp" alt="portfolio" width="320" height="369" loading="lazy" decoding="async">
                                     <a class="icon-btn" href="https://www.instagram.com/">
                                         <i class="fab fa-instagram"></i>
                                     </a>
@@ -732,7 +735,7 @@
                         <div class="item m-item">
                             <div class="instagram-card">
                                 <div class="instagram-card-img">
-                                    <img src="assets/img/instagram/insta_feed5.png" alt="portfolio">
+                                    <img src="assets/img/instagram/insta_feed5.webp" alt="portfolio" width="320" height="369" loading="lazy" decoding="async">
                                     <a class="icon-btn" href="https://www.instagram.com/">
                                         <i class="fab fa-instagram"></i>
                                     </a>
@@ -742,7 +745,7 @@
                         <div class="item m-item">
                             <div class="instagram-card">
                                 <div class="instagram-card-img">
-                                    <img src="assets/img/instagram/insta_feed6.png" alt="portfolio">
+                                    <img src="assets/img/instagram/insta_feed6.webp" alt="portfolio" width="320" height="369" loading="lazy" decoding="async">
                                     <a class="icon-btn" href="https://www.instagram.com/">
                                         <i class="fab fa-instagram"></i>
                                     </a>
@@ -770,13 +773,13 @@
                             <div class="widget footer-widget">
                                 <div class="widget-about">
                                     <div class="footer-logo">
-                                        <img src="assets/img/logo-white.svg" alt="logo">
+                                        <img src="assets/img/logo-white.svg" alt="logo" width="180" height="60">
                                     </div>
                                     <p class="footer-text">Welcome to Artvista, where history comes to life and art speaks volumes.</p>
                                     <div class="payment-card-wrap">
-                                        <a href="#"><img src="assets/img/icon/payment-card1.png" alt="img"></a>
-                                        <a href="#"><img src="assets/img/icon/payment-card2.png" alt="img"></a>
-                                        <a href="#"><img src="assets/img/icon/payment-card3.png" alt="img"></a>
+                                        <a href="#"><img src="assets/img/icon/payment-card1.webp" alt="img" width="30" height="19" loading="lazy" decoding="async"></a>
+                                        <a href="#"><img src="assets/img/icon/payment-card2.webp" alt="img" width="30" height="19" loading="lazy" decoding="async"></a>
+                                        <a href="#"><img src="assets/img/icon/payment-card3.webp" alt="img" width="30" height="19" loading="lazy" decoding="async"></a>
                                     </div>
                                     
                                 </div>
